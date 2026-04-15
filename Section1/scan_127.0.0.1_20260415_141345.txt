@@ -1,0 +1,11 @@
+Port Scan Report
+Target : 127.0.0.1
+Date   : Wed Apr 15 02:13:45 PM EDT 2026
+========================================
+Port 21 : CLOSED
+Port 22 : CLOSED
+Port 80 : CLOSED
+Port 443 : CLOSED
+Port 3306 : CLOSED
+========================================
+Summary: 0 open port(s) found

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Security Audit Report – 192.168.1.1</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f6f9; margin:0; padding:0; }
+    .container { max-width: 900px; margin: 40px auto; background: white;
+                  border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.1); overflow: hidden; }
+    .header { background: #2c3e50; color: white; padding: 24px 32px; }
+    .header h1 { margin:0; font-size: 22px; }
+    .header p  { margin: 4px 0 0; opacity: .7; font-size: 14px; }
+    .stats { display: flex; gap: 0; border-bottom: 1px solid #eee; }
+    .stat { flex: 1; padding: 18px 24px; text-align: center; border-right: 1px solid #eee; }
+    .stat:last-child { border-right: none; }
+    .stat .num { font-size: 32px; font-weight: bold; color: #2c3e50; }
+    .stat .lbl { font-size: 12px; color: #888; margin-top: 4px; }
+    .section { padding: 24px 32px; }
+    h2 { color: #2c3e50; border-bottom: 2px solid #ecf0f1; padding-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; }
+    th { background: #ecf0f1; text-align: left; padding: 10px 12px; font-size: 13px; color: #555; }
+    td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; font-size: 13px; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    .footer { background: #ecf0f1; text-align: center; padding: 12px; font-size: 12px; color: #888; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🔒 Security Audit Report</h1>
+    <p>Target: 192.168.1.1 &nbsp;|&nbsp; Generated: 2026-04-15 15:16:52 &nbsp;|&nbsp; Duration: 4.01s</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="num">4</div><div class="lbl">Ports Scanned</div></div>
+    <div class="stat"><div class="num">0</div><div class="lbl">Open Ports</div></div>
+    <div class="stat"><div class="num">0</div><div class="lbl">Findings</div></div>
+  </div>
+
+  <div class="section">
+    <h2>Port Summary</h2>
+    <table>
+      <thead><tr><th>Port</th><th>Service</th><th>Status</th><th>Findings</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>21</td>
+          <td>FTP</td>
+          <td style="color:#bdc3c7; font-weight:bold;">CLOSED</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>22</td>
+          <td>SSH</td>
+          <td style="color:#bdc3c7; font-weight:bold;">CLOSED</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>80</td>
+          <td>HTTP</td>
+          <td style="color:#bdc3c7; font-weight:bold;">CLOSED</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>443</td>
+          <td>HTTPS</td>
+          <td style="color:#bdc3c7; font-weight:bold;">CLOSED</td>
+          <td>0</td>
+        </tr></tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Vulnerability Findings</h2>
+    <p style="color:#888;">No vulnerabilities found on open ports.</p>
+  </div>
+
+  <div class="footer">CampusPe Cybersecurity &mdash; Educational Use Only</div>
+</div>
+</body>
+</html>
